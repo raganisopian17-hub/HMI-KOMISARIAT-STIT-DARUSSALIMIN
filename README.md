@@ -109,9 +109,9 @@
 <section id="struktur">
     <div class="card">
         <h2>Struktur Kepengurusan</h2>
-        <p>Ketua Umum: ..............</p>
-        <p>Sekretaris Umum: ..............</p>
-        <p>Bendahara Umum: ..............</p>
+        <p>Ketua Umum: Wade Raga Nisopian</p>
+        <p>Sekretaris Umum: Hasbiyallah</p>
+        <p>Bendahara Umum: Alfina Ramadani</p>
     </div>
 </section>
 
